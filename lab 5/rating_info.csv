@@ -1,0 +1,6 @@
+rating,rating_text,recommendation
+1,Poor,No
+2,Fair,No
+3,Average,Maybe
+4,Good,Yes
+5,Excellent,Yes
